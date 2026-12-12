@@ -1,4 +1,4 @@
-#Hello this is the creator of this math program and given guide how to use this 
+Hello this is the creator of this math program and given guide how to use this 
 First have python installed in your pc , you can download it from https://www.python.org/downloads/
 then don't open any file as that does nothing and only open the calculator file that too in your cmd or terminal(if mac) as it is a text program instead of gui
 then do the instructions when you open the program then don't take out any .py file out of the folder as it removes the nessecary assets to support the calculator
